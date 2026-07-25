@@ -1,0 +1,267 @@
+[
+  {
+    "id": 1,
+    "countryName": "World",
+    "capital": "-",
+    "population": "Null",
+    "interestingFact": "There are 195 countries in the world today, including 193 United Nations member states and 2 observer states.",
+      "flags": {
+    "svg": "https://cdn-icons-png.flaticon.com/512/44/44386.png",
+    "alt": "Planet Earth"
+  }
+},
+  {
+    "id": 2,
+    "countryName": "Nepal",
+    "capital": "Kathmandu",
+    "population": 29609623,
+    "interestingFact": "Nepal is home to Mount Everest, the tallest mountain in the world, standing at 8,848 meters.",
+    "flags": {
+      "svg": "https://flagcdn.com/np.svg",
+      "alt": "Flag of Nepal"
+    }
+  },
+  {
+    "id": 3,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": 104258327,
+    "interestingFact": "The Pyramids of Giza are one of the Seven Wonders of the Ancient World.",
+    "flags": {
+      "svg": "https://flagcdn.com/eg.svg",
+      "alt": "Flag of Egypt"
+    }
+  },
+  {
+    "id": 4,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 25687041,
+    "interestingFact": "Australia is home to the Great Barrier Reef, the largest coral reef system in the world.",
+    "flags": {
+      "svg": "https://flagcdn.com/au.svg",
+      "alt": "Flag of Austrelia"
+    }
+  },
+  {
+    "id": 5,
+    "countryName": "Brazil",
+    "capital": "Brasilia",
+    "population": 213993437,
+    "interestingFact": "Brazil is home to the Amazon Rainforest, the largest tropical rainforest in the world.",
+    "flags": {
+      "svg": "https://flagcdn.com/br.svg",
+      "alt": "Flag of Brazil"
+    }
+  },
+  {
+    "id": 6,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": 67407241,
+    "interestingFact": "The Eiffel Tower in Paris was once the tallest man-made structure in the world.",
+    "flags": {
+      "svg": "https://flagcdn.com/fr.svg",
+      "alt": "Flag of France"
+    }
+  },
+  {
+    "id": 7,
+    "countryName": "Russia",
+    "capital": "Moscow",
+    "population": 1324216107,
+    "interestingFact": "Russia is the largest country in the world by area, covering more than 17 million square kilometers.",
+    "flags": {
+      "svg": "https://flagcdn.com/ru.svg",
+      "alt": "Flag of Russia"
+    }
+  },
+  {
+    "id": 8,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": 1444216107,
+    "interestingFact": "The Great Wall of China is visible from space on rare occasions.",
+    "flags": {
+      "svg": "https://flagcdn.com/cn.svg",
+      "alt": "Flag of China"
+    }
+  },
+   {
+    "id": 9,
+    "countryName": "India",
+    "capital": "Delhi",
+    "population": 2444216107,
+    "interestingFact": "India is known for its rich culture and devotic places.",
+    "flags": {
+      "svg": "https://flagcdn.com/in.svg",
+      "alt": "Flag of India"
+    }
+  },
+   {
+    "id": 10,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 123294513,
+    "interestingFact": "Japan is famous for its advanced technology, cherry blossoms, and bullet trains.",
+    "flags": {
+      "svg": "https://flagcdn.com/jp.svg",
+      "alt": "Flag of Japan"
+    }
+  },
+  {
+    "id": 11,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": 83294633,
+    "interestingFact": "Germany is known for its engineering excellence and the famous Oktoberfest celebration.",
+    "flags": {
+      "svg": "https://flagcdn.com/de.svg",
+      "alt": "Flag of Germany"
+    }
+  },
+  {
+    "id": 12,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 41012633,
+    "interestingFact": "Canada has more lakes than any other country in the world.",
+    "flags": {
+      "svg": "https://flagcdn.com/ca.svg",
+      "alt": "Flag of Canada"
+    }
+  },
+  {
+    "id": 13,
+    "countryName": "Italy",
+    "capital": "Rome",
+    "population": 58850717,
+    "interestingFact": "Italy is home to the Colosseum, the Roman Empire, and world-famous cuisine.",
+    "flags": {
+      "svg": "https://flagcdn.com/it.svg",
+      "alt": "Flag of Italy"
+    }
+  },
+  {
+    "id": 14,
+    "countryName": "Spain",
+    "capital": "Madrid",
+    "population": 49077484,
+    "interestingFact": "Spain is famous for flamenco dancing, football, and beautiful Mediterranean beaches.",
+    "flags": {
+      "svg": "https://flagcdn.com/es.svg",
+      "alt": "Flag of Spain"
+    }
+  },
+  {
+    "id": 15,
+    "countryName": "Mexico",
+    "capital": "Mexico City",
+    "population": 131946900,
+    "interestingFact": "Mexico is known for its ancient Mayan and Aztec civilizations and delicious cuisine.",
+    "flags": {
+      "svg": "https://flagcdn.com/mx.svg",
+      "alt": "Flag of Mexico"
+    }
+  },
+  {
+    "id": 16,
+    "countryName": "South Korea",
+    "capital": "Seoul",
+    "population": 51712619,
+    "interestingFact": "South Korea is globally recognized for K-pop, technology, and high-speed internet.",
+    "flags": {
+      "svg": "https://flagcdn.com/kr.svg",
+      "alt": "Flag of South Korea"
+    }
+  },
+  {
+    "id": 17,
+    "countryName": "United Kingdom",
+    "capital": "London",
+    "population": 69138192,
+    "interestingFact": "The United Kingdom is home to Big Ben, Buckingham Palace, and the English language.",
+    "flags": {
+      "svg": "https://flagcdn.com/gb.svg",
+      "alt": "Flag of United Kingdom"
+    }
+  },
+  {
+    "id": 18,
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": 347275807,
+    "interestingFact": "The United States is home to the Grand Canyon, Hollywood, and Silicon Valley.",
+    "flags": {
+      "svg": "https://flagcdn.com/us.svg",
+      "alt": "Flag of United States"
+    }
+  },
+  {
+    "id": 19,
+    "countryName": "South Africa",
+    "capital": "Pretoria",
+    "population": 64874720,
+    "interestingFact": "South Africa has three capital cities and is famous for its incredible wildlife.",
+    "flags": {
+      "svg": "https://flagcdn.com/za.svg",
+      "alt": "Flag of South Africa"
+    }
+  },
+  {
+    "id": 20,
+    "countryName": "Argentina",
+    "capital": "Buenos Aires",
+    "population": 47327407,
+    "interestingFact": "Argentina is famous for tango dancing, football, and Patagonia's stunning landscapes.",
+    "flags": {
+      "svg": "https://flagcdn.com/ar.svg",
+      "alt": "Flag of Argentina"
+    }
+  },
+  {
+    "id": 21,
+    "countryName": "Saudi Arabia",
+    "capital": "Riyadh",
+    "population": 35300000,
+    "interestingFact": "Saudi Arabia is home to the holy cities of Mecca and Medina.",
+    "flags": {
+      "svg": "https://flagcdn.com/sa.svg",
+      "alt": "Flag of Saudi Arabia"
+    }
+  },
+  {
+    "id": 22,
+    "countryName": "Thailand",
+    "capital": "Bangkok",
+    "population": 71801279,
+    "interestingFact": "Thailand is known for its tropical beaches, ornate temples, and vibrant street food.",
+    "flags": {
+      "svg": "https://flagcdn.com/th.svg",
+      "alt": "Flag of Thailand"
+    }
+  },
+  {
+    "id": 23,
+    "countryName": "Turkey",
+    "capital": "Ankara",
+    "population": 87473805,
+    "interestingFact": "Turkey uniquely spans both Europe and Asia across the Bosphorus Strait.",
+    "flags": {
+      "svg": "https://flagcdn.com/tr.svg",
+      "alt": "Flag of Turkey"
+    }
+  },
+  {
+    "id": 24,
+    "countryName": "New Zealand",
+    "capital": "Wellington",
+    "population": 5359600,
+    "interestingFact": "New Zealand is famous for its breathtaking scenery and as the filming location of The Lord of the Rings.",
+    "flags": {
+      "svg": "https://flagcdn.com/nz.svg",
+      "alt": "Flag of New Zealand"
+    }
+  }
+
+]

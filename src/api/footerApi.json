@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find us",
+    "details": "Bhopal, Madhya pradesh"
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Call us",
+    "details": "9071234321"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Mail us",
+    "details": "1234@gmail.com"
+  }
+]
